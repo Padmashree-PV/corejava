@@ -1,0 +1,230 @@
+[33mcommit c6bf1e65c3825f2e5bd7ea30763fd96992b55ca3[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Padma Shree PV <padmashreepv11@gmail.com>
+Date:   Sat Dec 19 09:41:58 2026 +0530
+
+    Initial commit
+
+[1mdiff --git a/.gitignore b/.gitignore[m
+[1mnew file mode 100644[m
+[1mindex 0000000..a647539[m
+[1m--- /dev/null[m
+[1m+++ b/.gitignore[m
+[36m@@ -0,0 +1,9 @@[m
+[32m+[m[32m.metadata/[m
+[32m+[m[32mbin/[m
+[32m+[m[32mtarget/[m
+[32m+[m[32mbuild/[m
+[32m+[m[32m.classpath[m
+[32m+[m[32m.project[m
+[32m+[m[32m.settings/[m
+[32m+[m[32m*.class[m
+[32m+[m[32m*.log[m
+[1mdiff --git a/Employee/src/Employee/Staff.java b/Employee/src/Employee/Staff.java[m
+[1mnew file mode 100644[m
+[1mindex 0000000..4879370[m
+[1m--- /dev/null[m
+[1m+++ b/Employee/src/Employee/Staff.java[m
+[36m@@ -0,0 +1,17 @@[m
+[32m+[m[32mpackage Employee;[m
+[32m+[m
+[32m+[m[32mpublic class Staff {[m
+[32m+[m	[32mString name;[m
+[32m+[m	[32mStaff(String name){[m
+[32m+[m		[32mthis.name=name;[m
+[32m+[m	[32m}[m
+[32m+[m	[32mvoid display() {[m
+[32m+[m		[32mSystem.out.println(name);[m
+[32m+[m	[32m}[m
+[32m+[m	[32mpublic static void main(String[] args) {[m
+[32m+[m		[32mStaff e=new Staff("shree");[m
+[32m+[m		[32me.display();[m
+[32m+[m		[32mStaff e1=new Staff("padma shree");[m
+[32m+[m		[32me1.display();[m
+[32m+[m	[32m}[m
+[32m+[m[32m}[m
+[1mdiff --git a/README.md b/README.md[m
+[1mnew file mode 100644[m
+[1mindex 0000000..ea17c68[m
+[1m--- /dev/null[m
+[1m+++ b/README.md[m
+[36m@@ -0,0 +1,3 @@[m
+[32m+[m[32m"# corejava"[m[41m [m
+[32m+[m[32m"# java"[m[41m [m
+[32m+[m[32m"# java"[m[41m [m
+[1mdiff --git a/oops/src/Frameworks/Arraylist.java b/oops/src/Frameworks/Arraylist.java[m
+[1mnew file mode 100644[m
+[1mindex 0000000..9355fd8[m
+[1m--- /dev/null[m
+[1m+++ b/oops/src/Frameworks/Arraylist.java[m
+[36m@@ -0,0 +1,21 @@[m
+[32m+[m[32mpackage Frameworks;[m
+[32m+[m	[32mimport java.util.*;[m
+[32m+[m[32mpublic class Arraylist {[m
+[32m+[m	[32mpublic static void main(String[] args) {[m
+[32m+[m		[32mArrayList<String> s=new ArrayList<>();[m
+[32m+[m		[32ms.add("shree");[m
+[32m+[m		[32ms.add("lithika");[m
+[32m+[m		[32ms.add("hemanth");[m
+[32m+[m		[32ms.add("hemavathi");[m
+[32m+[m		[32ms.add("viswanadan");[m
+[32m+[m		[32mSystem.out.println("students"+s);[m
+[32m+[m		[32mSystem.out.println(s.get(0));[m
+[32m+[m		[32ms.set(2, "padma shree");[m
+[32m+[m		[32mSystem.out.println("students"+s);[m
+[32m+[m		[32ms.remove("hemanth");[m
+[32m+[m		[32mSystem.out.println("students"+s);[m
+[32m+[m		[32mSystem.out.println("size"+s.size());[m
+[32m+[m		[32mSystem.out.println("is shree present"+s.contains("shree"));[m
+[32m+[m[41m		[m
+[32m+[m	[32m}[m
+[32m+[m[32m}[m
+[1mdiff --git a/oops/src/Frameworks/Map.java b/oops/src/Frameworks/Map.java[m
+[1mnew file mode 100644[m
+[1mindex 0000000..c390ae5[m
+[1m--- /dev/null[m
+[1m+++ b/oops/src/Frameworks/Map.java[m
+[36m@@ -0,0 +1,18 @@[m
+[32m+[m[32mpackage Frameworks;[m
+[32m+[m	[32mimport java.util.*;[m
+[32m+[m[32mpublic class Map {[m
+[32m+[m	[32mpublic static void main(String[] args) {[m
+[32m+[m		[32mHashMap<Integer,String> s=new HashMap<>();[m
+[32m+[m		[32ms.put(101,"shree");[m
+[32m+[m		[32ms.put(102,"hema");[m
+[32m+[m		[32ms.put(103,"lithi");[m
+[32m+[m		[32mSystem.out.println(s.get(101));[m
+[32m+[m		[32mSystem.out.println(s.containsKey(102));[m
+[32m+[m		[32mSystem.out.println(s.containsValue("lithi"));[m
+[32m+[m		[32mSystem.out.println(s.size());[m
+[32m+[m		[32ms.remove(101);[m
+[32m+[m		[32mSystem.out.println(s);[m
+[32m+[m		[32ms.clear();[m
+[32m+[m		[32mSystem.out.println(s);[m
+[32m+[m	[32m}[m
+[32m+[m[32m}[m
+[1mdiff --git a/oops/src/Frameworks/set.java b/oops/src/Frameworks/set.java[m
+[1mnew file mode 100644[m
+[1mindex 0000000..18c2e8b[m
+[1m--- /dev/null[m
+[1m+++ b/oops/src/Frameworks/set.java[m
+[36m@@ -0,0 +1,14 @@[m
+[32m+[m[32mpackage Frameworks;[m
+[32m+[m	[32mimport java.util.*;[m
+[32m+[m[32mpublic class set {[m
+[32m+[m	[32mpublic static void main(String[] args) {[m
+[32m+[m	[32mSet<String> name=new HashSet<>();[m
+[32m+[m	[32mname.add("dog");[m
+[32m+[m	[32mname.add("cat");[m
+[32m+[m	[32mname.add("pig");[m
+[32m+[m	[32mSystem.out.println(name);[m
+[32m+[m	[32mSystem.out.println(name.contains("dog"));[m
+[32m+[m	[32mname.remove("dog");[m
+[32m+[m	[32mSystem.out.println(name);[m
+[32m+[m	[32m}[m
+[32m+[m[32m}[m
+\ No newline at end of file[m
+[1mdiff --git a/oops/src/Parent/Animal.java b/oops/src/Parent/Animal.java[m
+[1mnew file mode 100644[m
+[1mindex 0000000..0f853aa[m
+[1m--- /dev/null[m
+[1m+++ b/oops/src/Parent/Animal.java[m
+[36m@@ -0,0 +1,15 @@[m
+[32m+[m[32mpackage Parent;[m
+[32m+[m[32mint a;[m
+[32m+[m[32mvoid display() {[m
+[32m+[m	[32mSystem.out.println(a);[m
+[32m+[m[32m}[m
+[32m+[m[32mclass Dog extends Animal{[m
+[32m+[m	[32mint b;[m
+[32m+[m	[32mvoid show() {[m
+[32m+[m		[32mSystem.out.println(b);[m
+[32m+[m	[32m}[m
+[32m+[m	[32mclass Cat extends Animal{[m
+[32m+[m		[32mint c;[m
+[32m+[m		[32mvoid display1() {[m
+[32m+[m			[32mSystem.out.println(c);[m
+[32m+[m		[32m}[m
+[1mdiff --git a/oops/src/encapsulation/Demo.java b/oops/src/encapsulation/Demo.java[m
+[1mnew file mode 100644[m
+[1mindex 0000000..5ec7f5a[m
+[1m--- /dev/null[m
+[1m+++ b/oops/src/encapsulation/Demo.java[m
+[36m@@ -0,0 +1,21 @@[m
+[32m+[m[32mpackage encapsulation;[m
+[32m+[m	[32mclass Student{[m
+[32m+[m		[32mprivate String name;[m
+[32m+[m		[32mprivate int age;[m
+[32m+[m		[32mStudent (String name,int age){[m
+[32m+[m			[32mthis.name=name;[m
+[32m+[m			[32mthis.age=age;[m
+[32m+[m		[32m}[m
+[32m+[m		[32mString getName() {[m
+[32m+[m			[32mreturn name;[m
+[32m+[m		[32m}[m
+[32m+[m		[32mint getAge() {[m
+[32m+[m			[32mreturn age;[m
+[32m+[m		[32m}[m
+[32m+[m	[32m}[m
+[32m+[m[32mpublic class Demo {[m
+[32m+[m	[32mpublic static void main(String[] args) {[m
+[32m+[m		[32mStudent s=new Student("padma shree",20);[m
+[32m+[m		[32mString f=s.getName()[m
+[32m+[m	[32m}[m
+[32m+[m[32m}[m
+[1mdiff --git a/oops/src/module-info.java b/oops/src/module-info.java[m
+[1mnew file mode 100644[m
+[1mindex 0000000..1e9e8c5[m
+[1m--- /dev/null[m
+[1m+++ b/oops/src/module-info.java[m
+[36m@@ -0,0 +1,8 @@[m
+[32m+[m[32m/**[m
+[32m+[m[32m *[m[41m [m
+[32m+[m[32m */[m
+[32m+[m[32m/**[m
+[32m+[m[32m *[m[41m [m
+[32m+[m[32m */[m
+[32m+[m[32mmodule oops {[m
+[32m+[m[32m}[m
+\ No newline at end of file[m
+[1mdiff --git a/oops/src/oops/Abstraction.java b/oops/src/oops/Abstraction.java[m
+[1mnew file mode 100644[m
+[1mindex 0000000..1627a94[m
+[1m--- /dev/null[m
+[1m+++ b/oops/src/oops/Abstraction.java[m
+[36m@@ -0,0 +1,26 @@[m
+[32m+[m[32mpackage oops;[m
+[32m+[m	[32mabstract class Animal{[m
+[32m+[m		[32mabstract void sound();[m
+[32m+[m		[32mvoid eat() {[m
+[32m+[m			[32mSystem.out.println("animal is eating");[m
+[32m+[m		[32m}[m
+[32m+[m	[32m}[m
+[32m+[m	[32mclass dog extends Animal{[m
+[32m+[m		[32mvoid sound() {[m
+[32m+[m			[32mSystem.out.println("dog barks");[m
+[32m+[m		[32m}[m
+[32m+[m	[32m}[m
+[32m+[m	[32mclass cat extends Animal{[m
+[32m+[m		[32mvoid sound() {[m
+[32m+[m			[32mSystem.out.println("cat meows");[m
+[32m+[m		[32m}[m
+[32m+[m	[32m}[m
+[32m+[m[32mpublic class Abstraction {[m
+[32m+[m	[32mpublic static void main(String[] args) {[m
+[32m+[m		[32mdog d=new dog();[m
+[32m+[m		[32md.sound();[m
+[32m+[m		[32md.eat();[m
+[32m+[m		[32mcat c=new cat();[m
+[32m+[m		[32mc.sound();[m
+[32m+[m	[32m}[m
+[32m+[m[32m}[m
+[1mdiff --git a/oops/src/oops/Class.java b/oops/src/oops/Class.java[m
+[1mnew file mode 100644[m
+[1mindex 0000000..4900927[m
+[1m--- /dev/null[m
+[1m+++ b/oops/src/oops/Class.java[m
+[36m@@ -0,0 +1,19 @@[m
+[32m+[m[32mpackage oops;[m
+[32m+[m
+[32m+[m[32mpublic class Class{[m
+[32m+[
